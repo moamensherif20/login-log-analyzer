@@ -1,0 +1,18 @@
+Dec 18 10:00:05 server sshd[1000]: Accepted publickey for moamen from 192.168.1.20 port 51000 ssh2
+Dec 18 10:02:00 server sshd[1100]: Failed password for root from 203.0.113.45 port 40000 ssh2
+Dec 18 10:02:06 server sshd[1101]: Failed password for invalid user admin from 203.0.113.45 port 40001 ssh2
+Dec 18 10:02:12 server sshd[1102]: Failed password for invalid user test from 203.0.113.45 port 40002 ssh2
+Dec 18 10:02:18 server sshd[1103]: Failed password for invalid user oracle from 203.0.113.45 port 40003 ssh2
+Dec 18 10:02:24 server sshd[1104]: Failed password for invalid user ubuntu from 203.0.113.45 port 40004 ssh2
+Dec 18 10:02:30 server sshd[1105]: Failed password for root from 203.0.113.45 port 40005 ssh2
+Dec 18 10:02:36 server sshd[1106]: Failed password for invalid user pi from 203.0.113.45 port 40006 ssh2
+Dec 18 10:02:42 server sshd[1107]: Failed password for invalid user admin from 203.0.113.45 port 40007 ssh2
+Dec 18 10:03:10 server sshd[1200]: Accepted password for admin from 203.0.113.45 port 40100 ssh2
+Dec 18 10:05:00 server sshd[1300]: Failed password for moamen from 192.168.1.20 port 51010 ssh2
+Dec 18 10:10:00 server sshd[1400]: Failed password for invalid user guest from 198.51.100.7 port 50000 ssh2
+Dec 18 10:14:00 server sshd[1401]: Failed password for invalid user guest from 198.51.100.7 port 50001 ssh2
+Dec 18 10:18:00 server sshd[1402]: Failed password for invalid user guest from 198.51.100.7 port 50002 ssh2
+Dec 18 10:22:00 server sshd[1403]: Failed password for invalid user guest from 198.51.100.7 port 50003 ssh2
+Dec 18 10:26:00 server sshd[1404]: Failed password for invalid user guest from 198.51.100.7 port 50004 ssh2
+Dec 18 10:30:00 server sshd[1405]: Failed password for invalid user guest from 198.51.100.7 port 50005 ssh2
+Dec 18 10:30:00 server sshd[1500]: Accepted publickey for moamen from 192.168.1.20 port 51020 ssh2
